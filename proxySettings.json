@@ -141,6 +141,7 @@
     "pdb": "chemical/x-pdb",
     "pqf": "application/x-cprplayer",
     "pqi": "application/cprplayer",
+    "pr": "application/x-squeak-source",
     "pw3": "application/x-pulse-player-32",
     "pwc": "application/x-pulse-player",
     "pwn": "application/x-pulse-download",
