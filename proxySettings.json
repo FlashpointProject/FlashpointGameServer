@@ -138,6 +138,7 @@
     "nms": "application/x-virtools",
     "p3d": "application/x-p3d",
     "pdb": "chemical/x-pdb",
+    "pr": "application/x-squeak-source",
     "pqf": "application/x-cprplayer",
     "pqi": "application/cprplayer",
     "pw3": "application/x-pulse-player-32",
